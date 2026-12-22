@@ -16,3 +16,10 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "pip"
+    directory: "/"
+    exclude-paths:
+      - "pyproject.toml"
+      - "uv.lock"
+    schedule:
+      interval: "weekly"
